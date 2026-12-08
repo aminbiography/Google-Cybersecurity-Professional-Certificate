@@ -1,48 +1,11 @@
-<<<<<<< HEAD
 # Google Cloud Cybersecurity Professional Certificate
-=======
-"""
+
+---
+
 Google Cybersecurity Professional Certificate
-=============================================
 
-View Certificate Badge:
------------------------
-https://www.credly.com/badges/YOUR_BADGE_ID
+---
 
-<img src="https://images.credly.com/size/680x680/images/0bf0f2da-a699-4c82-82e2-56dcf1f2e1c7/image.png" 
-     alt="Google Cybersecurity Certificate on Coursera" width="300"/>
-
-Live Project Page:
-------------------
-https://aminbiography.github.io/Google-Cybersecurity-Professional-Certificate/
-
-License
--------
-MIT License
-
-Copyright (c) 2024 Mohammad Aminul Islam
-
-This repository contains personal notes and official certificates from the
-Google Cybersecurity Professional Certificate on Coursera.
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Materials"), to deal
-in the Materials without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Materials, and to permit persons to whom the Materials are
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Materials.
-
-THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE MATERIALS OR THE USE OR OTHER DEALINGS IN
-THE MATERIALS.
-"""
 
 # List of Coursera Certificates (Courses 1-8)
 certificates = [
@@ -88,13 +51,7 @@ certificates = [
     }
 ]
 
-# Function to display certificates
-def display_certificates(certs):
-    for cert in certs:
-        print(f" {cert['title']}")
-        print(f" {cert['url']}")
-        print(f" {cert['image']}")
-        print("-" * 80)
+
 
 
 # Run display
